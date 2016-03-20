@@ -23,7 +23,7 @@ Please keep the following in mind if you are contributing code:
 
 
 - [x] Skip backwards before resume
-- [ ] Control speed
+- [x] Control speed
 - [ ] Scrubbable progress bar (with file name)
 - [ ] Storage
   - [ ] Autosaving
