@@ -24,7 +24,7 @@ Please keep the following in mind if you are contributing code:
 
 - [x] Skip backwards before resume
 - [x] Control speed
-- [ ] Scrubbable progress bar (with file name)
+- [x] Scrubbable progress bar (with file name)
 - [ ] Storage
   - [ ] Autosaving
   - [ ] History panel
@@ -42,7 +42,8 @@ Please keep the following in mind if you are contributing code:
   - [ ] Export to Google Drive
   - [ ] Export to OTR
 - [ ] Import OTR
-- [ ] Select file
+- [ ] Select media file
+- [ ] Clear media file
 - [ ] Video files (with player in corner)
 - [ ] YouTube
 - [ ] Offline access (with ServiceWorkers)
@@ -51,8 +52,8 @@ Please keep the following in mind if you are contributing code:
   - [x] Esc: Play/pause
   - [x] F1 (or Ctrl+1): Rewind
   - [x] F2 (or Ctrl+2): Fast-forward
-  - [ ] F3 (or Ctrl+3): Slow down
-  - [ ] F4 (or Ctrl+4): Speed up
+  - [x] F3 (or Ctrl+3): Slow down
+  - [x] F4 (or Ctrl+4): Speed up
   - [x] Ctrl+B: Bold
   - [x] Ctrl+I: Italic
   - [x] Ctrl+U: Underline
