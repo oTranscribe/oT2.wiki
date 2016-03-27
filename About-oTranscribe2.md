@@ -31,10 +31,13 @@ Please keep the following in mind if you are contributing code:
   - [ ] History for file
 - [ ] Multiple language support
 - [ ] Help page (or maybe a link to page on github wiki)
-- [ ] "Last media"
-- [ ] Browser filetype compatibility
-  - [ ] check when loading in a file
-  - [ ] provide message in UI
+- [ ] "Last media" - stored in saved file?
+- [ ] Speed slider styling
+- [ ] Improve performance of progress bar
+- [ ] Formatting buttons light up when over a formatted section (queryState?)
+- [x] Browser filetype compatibility
+  - [x] check when loading in a file
+  - [x] provide message in UI
 - [ ] Export
   - [ ] Export panel
   - [ ] Export plain text
@@ -42,8 +45,8 @@ Please keep the following in mind if you are contributing code:
   - [ ] Export to Google Drive
   - [ ] Export to OTR
 - [ ] Import OTR
-- [ ] Select media file
-- [ ] Clear media file
+- [x] Select media file
+- [x] Clear media file
 - [ ] Video files (with player in corner)
 - [ ] YouTube
 - [ ] Offline access (with ServiceWorkers)
@@ -60,6 +63,8 @@ Please keep the following in mind if you are contributing code:
   - [x] Ctrl+J: Insert timestamp
   - [ ] Ctrl+S: Manual backup
 - [ ] Bugfix (Safari only): When removing formatting, caret jumps to end of line
+- [ ] Bugfix (Safari only): Hitting return loses texteditor focus
+- [ ] Bugfix: Can’t upload same audio file twice in a row
   
 ## New features to add:
 
