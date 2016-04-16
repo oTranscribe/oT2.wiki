@@ -49,7 +49,7 @@ Please keep the following in mind if you are contributing code:
 - [x] Clear media file
 - [ ] Video files (with player in corner)
 - [ ] YouTube
-- [ ] Offline access (with ServiceWorkers)
+- [ ] Offline access (with ServiceWorkers, maybe using [jakecache](https://github.com/kenchris/jakecache))
 - [ ] Keyboard shortcuts
   - [x] Should all work even when text editor is focused (add class 'mousetrap' to '.text-editor')
   - [x] Esc: Play/pause
