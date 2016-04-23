@@ -26,7 +26,7 @@ Please keep the following in mind if you are contributing code:
 - [x] Control speed
 - [x] Scrubbable progress bar (with file name)
 - [ ] Storage
-  - [ ] Autosaving
+  - [x] Autosaving
   - [ ] History panel
   - [ ] History for file
 - [ ] Multiple language support
@@ -50,7 +50,7 @@ Please keep the following in mind if you are contributing code:
 - [ ] Video files (with player in corner)
 - [ ] YouTube
 - [ ] Offline access (with ServiceWorkers, maybe using [jakecache](https://github.com/kenchris/jakecache))
-- [ ] Keyboard shortcuts
+- [x] Keyboard shortcuts
   - [x] Should all work even when text editor is focused (add class 'mousetrap' to '.text-editor')
   - [x] Esc: Play/pause
   - [x] F1 (or Ctrl+1): Rewind
@@ -61,7 +61,7 @@ Please keep the following in mind if you are contributing code:
   - [x] Ctrl+I: Italic
   - [x] Ctrl+U: Underline
   - [x] Ctrl+J: Insert timestamp
-  - [ ] Ctrl+S: Manual backup
+  - [x] Ctrl+S: Manual backup
 - [ ] Bugfix (Safari only): When removing formatting, caret jumps to end of line
 - [ ] Bugfix (Safari only): Hitting return loses texteditor focus
 - [ ] Bugfix: Can’t upload same audio file twice in a row
@@ -73,4 +73,4 @@ Please keep the following in mind if you are contributing code:
   - [ ] Google Drive
 - [ ] Right-to-left language support
 - [ ] Soundcloud support
-- [ ] Switch (text editor) files
+- [x] Switch (text editor) files
