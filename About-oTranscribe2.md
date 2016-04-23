@@ -28,18 +28,19 @@ Please keep the following in mind if you are contributing code:
 - [ ] Storage
   - [x] Autosaving
   - [ ] History panel
-  - [ ] History for file
+  - [ ] Store history for file
+  - [ ] Restore past version
 - [ ] Multiple language support
 - [ ] Help page (or maybe a link to page on github wiki)
-- [ ] "Last media" - stored in saved file?
-- [ ] Speed slider styling
+- [ ] "Last media" stored in transcript details
+- [x] Speed slider styling
 - [ ] Improve performance of progress bar
 - [ ] Formatting buttons light up when over a formatted section (queryState?)
 - [x] Browser filetype compatibility
   - [x] check when loading in a file
   - [x] provide message in UI
 - [ ] Export
-  - [ ] Export panel
+  - [ ] Export panel UI
   - [ ] Export plain text
   - [ ] Export Markdown
   - [ ] Export to Google Drive
@@ -62,6 +63,7 @@ Please keep the following in mind if you are contributing code:
   - [x] Ctrl+U: Underline
   - [x] Ctrl+J: Insert timestamp
   - [x] Ctrl+S: Manual backup
+  - [x] Ctrl+O: Open file list
 - [ ] Bugfix (Safari only): When removing formatting, caret jumps to end of line
 - [ ] Bugfix (Safari only): Hitting return loses texteditor focus
 - [ ] Bugfix: Can’t upload same audio file twice in a row
@@ -74,3 +76,4 @@ Please keep the following in mind if you are contributing code:
 - [ ] Right-to-left language support
 - [ ] Soundcloud support
 - [x] Switch (text editor) files
+- [ ] Export OTR with embedded media file
