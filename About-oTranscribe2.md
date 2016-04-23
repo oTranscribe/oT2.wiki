@@ -35,7 +35,7 @@ Please keep the following in mind if you are contributing code:
 - [ ] "Last media" stored in transcript details
 - [x] Speed slider styling
 - [ ] Improve performance of progress bar
-- [ ] Formatting buttons light up when over a formatted section (queryState?)
+- [x] Formatting buttons light up when over a formatted section (queryState?)
 - [x] Browser filetype compatibility
   - [x] check when loading in a file
   - [x] provide message in UI
