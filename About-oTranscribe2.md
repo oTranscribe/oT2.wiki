@@ -77,4 +77,4 @@ Please keep the following in mind if you are contributing code:
 - [ ] Soundcloud support
 - [x] Switch (text editor) files
 - [ ] Export OTR with embedded media file
-- [ ] Foot pedal (maybe via browser extension)
+- [ ] Foot pedal (maybe via [Chrome app](http://www.appnearme.com/blog/2014/7/21/chrome-usb-hid-controlling-your-usb-device-javascr/) or by packaging an Electron desktop app with [this node library](https://github.com/node-hid/node-hid))
