@@ -77,3 +77,4 @@ Please keep the following in mind if you are contributing code:
 - [ ] Soundcloud support
 - [x] Switch (text editor) files
 - [ ] Export OTR with embedded media file
+- [ ] Foot pedal (maybe via browser extension)
