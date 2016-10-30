@@ -1,3 +1,5 @@
+_Update October 2016: I've abandoned this project for [Project Renovation](https://github.com/oTranscribe/oTranscribe/wiki/Project-Renovation), a bottom-up attempt at achieving the same goals._
+
 oTranscribe is used by thousands of people every day -- but the code is messy, undocumented and untested. **oTranscribe2** is an attempt to rewrite the application from the ground up to enhance:
 
 - Stability: Well-tested code should hopefully result in fewer bugs for end users.
